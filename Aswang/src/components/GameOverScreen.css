@@ -1,0 +1,35 @@
+.game-over-screen {
+  height: 100vh;
+  width: 100vw;
+  background: url('C:\My Files\College Subjects 2rd Year 1st Sem\APPDEVT\Midterm\Aswang\src\img\hands BG.png') no-repeat center center;
+  background-size: cover; 
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.game-over-title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.game-over-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.2rem;
+  background-color: crimson;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.game-over-button:hover {
+  background-color: darkred;
+}

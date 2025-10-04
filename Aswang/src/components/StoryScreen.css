@@ -1,0 +1,57 @@
+.story-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: url('C:\My Files\College Subjects 2rd Year 1st Sem\APPDEVT\Midterm\Aswang\src\img\Blood BG.png') no-repeat center center;
+  background-size: cover;
+  background-color: #000;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.story-screen h2 {
+  max-width: 800px;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.choices button {
+  padding: 0.75em 1.5em;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: #1a1a1a;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+
+.choices button:hover {
+  background-color: #333;
+}
+
+.player-status {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+

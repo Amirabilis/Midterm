@@ -1,0 +1,41 @@
+.victory-screen {
+  height: 100vh;
+  width: 100vw;
+  background: url('C:\My Files\College Subjects 2rd Year 1st Sem\APPDEVT\Midterm\Aswang\src\img\Wolf BG.png') no-repeat center center;
+  background-size: cover;
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.victory-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.victory-message {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.victory-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: hwb(0 0% 0%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.victory-button:hover {
+  background-color: #222;
+}
